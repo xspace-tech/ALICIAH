@@ -1,1 +1,73 @@
-{"buildpacks":[{"url":"heroku/nodejs"},{"url":"https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest"}],"description":"ALICIAH deploy — the loader downloads the scrambled bot and starts it. Worker only, no web dyno.","env":{"ALICE_ENABLED":{"description":"Alice the chatbot on or off (true/false). Default: false.","required":false},"ANTI_DELETE_ENABLED":{"description":"Bring back deleted messages (true/false). Default: false.","required":false},"ANTI_DELETE_MODE":{"description":"Where deleted messages go: samechat or dm. Default: samechat.","required":false},"AUTOVIEW_STATUS":{"description":"View WhatsApp statuses automatically (true/false). Default: true.","required":false},"AUTO_LIKE_GROUP_STATUS":{"description":"Like group statuses automatically (true/false). Default: true.","required":false},"AUTO_LIKE_STATUS":{"description":"Like statuses automatically (true/false). Default: false.","required":false},"AUTO_REPLY_STATUS":{"description":"Reply to statuses automatically (true/false). Default: false.","required":false},"AUTO_VIEW_GROUP_STATUS":{"description":"View group statuses automatically (true/false). Default: true.","required":false},"BOT_NAME":{"description":"The bot's name, shown in its replies.","required":false},"PREFIX":{"description":"The command prefix the bot listens for (e.g. . or ,).","required":false},"SESSION_ID":{"description":"The session ID / handle for the bot.","required":true},"STATUS_LIKE_EMOJIS":{"description":"The emoji used when auto-liking a status. Default: blue heart.","required":false},"STATUS_REPLY_TEXT":{"description":"The text used when auto-replying to a status.","required":false}},"formation":{"worker":{"amount":1,"size":"Eco"}},"name":"aliciah","stack":"heroku-24"}
+{
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    },
+    {
+      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest"
+    }
+  ],
+  "description": "ALICIAH deploy — the loader downloads the bot and starts it. Worker only, no web dyno.",
+  "env": {
+    "ALICE_ENABLED": {
+      "description": "Alice the chatbot on or off (true/false). Default: false.",
+      "required": false
+    },
+    "ANTI_DELETE_ENABLED": {
+      "description": "Bring back deleted messages (true/false). Default: false.",
+      "required": false
+    },
+    "ANTI_DELETE_MODE": {
+      "description": "Where deleted messages go: samechat or dm. Default: samechat.",
+      "required": false
+    },
+    "AUTOVIEW_STATUS": {
+      "description": "View WhatsApp statuses automatically (true/false). Default: true.",
+      "required": false
+    },
+    "AUTO_LIKE_GROUP_STATUS": {
+      "description": "Like group statuses automatically (true/false). Default: true.",
+      "required": false
+    },
+    "AUTO_LIKE_STATUS": {
+      "description": "Like statuses automatically (true/false). Default: false.",
+      "required": false
+    },
+    "AUTO_REPLY_STATUS": {
+      "description": "Reply to statuses automatically (true/false). Default: false.",
+      "required": false
+    },
+    "AUTO_VIEW_GROUP_STATUS": {
+      "description": "View group statuses automatically (true/false). Default: true.",
+      "required": false
+    },
+    "BOT_NAME": {
+      "description": "The bot's name, shown in its replies.",
+      "required": false
+    },
+    "PREFIX": {
+      "description": "The command prefix the bot listens for (e.g. . or ,).",
+      "required": false
+    },
+    "SESSION_ID": {
+      "description": "The session ID / handle for the bot.",
+      "required": true
+    },
+    "STATUS_LIKE_EMOJIS": {
+      "description": "The emoji used when auto-liking a status. Default: blue heart.",
+      "required": false
+    },
+    "STATUS_REPLY_TEXT": {
+      "description": "The text used when auto-replying to a status.",
+      "required": false
+    }
+  },
+  "formation": {
+    "worker": {
+      "amount": 1,
+      "size": "Eco"
+    }
+  },
+  "name": "aliciah",
+  "stack": "heroku-24"
+}

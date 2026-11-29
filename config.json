@@ -1,1 +1,47 @@
-{"bundleUrl":"","neon":{"databaseUrlEnv":"DATABASE_URL","mode":"byod"},"persistence":{"dataDir":"data","databaseDir":"database","sessionDir":"session","volumeRequired":true},"platforms":{"fly":{"cost":"~$3.90/mo, $0 inside the $5/mo free allowance","file":"fly.toml"},"heroku":{"cost":"$5/mo Eco worker","file":"app.json + Procfile"},"koyeb":{"cost":"~$29/mo, not recommended","file":"koyeb.yaml"},"railway":{"cost":"~$5/mo flat","file":"railway.json"},"render":{"cost":"$7.25/mo fixed","file":"render.yaml"},"vps":{"cost":"user's own call","file":"README steps"}},"runtime":{"ffmpeg":true,"installFlag":"--onnxruntime-node-install-cuda=skip","node":"20"},"sessionHandleEnv":"SESSION_ID","sessionHandlePrefix":null,"version":1}
+{
+  "bundleUrl": "",
+  "neon": {
+    "databaseUrlEnv": "DATABASE_URL",
+    "mode": "byod"
+  },
+  "persistence": {
+    "dataDir": "data",
+    "databaseDir": "database",
+    "sessionDir": "session",
+    "volumeRequired": true
+  },
+  "platforms": {
+    "fly": {
+      "cost": "~$3.90/mo, $0 inside the $5/mo free allowance",
+      "file": "fly.toml"
+    },
+    "heroku": {
+      "cost": "$5/mo Eco worker",
+      "file": "app.json + Procfile"
+    },
+    "koyeb": {
+      "cost": "~$29/mo, not recommended",
+      "file": "koyeb.yaml"
+    },
+    "railway": {
+      "cost": "~$5/mo flat",
+      "file": "railway.json"
+    },
+    "render": {
+      "cost": "$7.25/mo fixed",
+      "file": "render.yaml"
+    },
+    "vps": {
+      "cost": "user's own call",
+      "file": "README steps"
+    }
+  },
+  "runtime": {
+    "ffmpeg": true,
+    "installFlag": "--onnxruntime-node-install-cuda=skip",
+    "node": "20"
+  },
+  "sessionHandleEnv": "SESSION_ID",
+  "sessionHandlePrefix": null,
+  "version": 1
+}

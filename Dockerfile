@@ -11,9 +11,9 @@ RUN apt-get update \
 
 WORKDIR /app
 
-COPY package.json package-lock.json ./
-RUN npm ci --omit=dev
+COPY package.json ./
+RUN npm install --omit=dev
 
-COPY index.obf.js config.json ./
+COPY index.js config.json ./
 
-CMD ["node", "index.obf.js"]
+CMD ["node", "index.js"]

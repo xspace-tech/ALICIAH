@@ -1,1 +1,1 @@
-worker: node index.obf.js
+worker: node index.js
