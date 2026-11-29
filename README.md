@@ -78,10 +78,6 @@ Copy `.env.example` to `.env` and fill in your own values. The only required one
 
 `config.json` holds the repo's settings in one place. Environment variables always win over the file, so you can override anything without editing it.
 
-## What is NOT in this repo
-
-No bot source, no session data, no `.env` with real values, no connection string, no phone number, no handle. If you find one, open an issue — it does not belong here.
-
 ---
 
 > 💬 Support & Community
