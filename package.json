@@ -1,4 +1,24 @@
 {
+  "name": "aliciah",
+
+  "version": "1.0.0",
+
+  "description": "Deploy-ready public loader for ALICIAH: downloads the bot, sets it up, and starts it.",
+
+  "main": "index.js",
+
+  "engines": {
+    "node": ">=20"
+  },
+
+  "scripts": {
+    "start": "node index.js"
+  },
+
+  "author": "XSPACE TECH KE",
+
+  "license": "MIT",
+
   "dependencies": {
     "adm-zip": "^0.5.16",
     "@ffmpeg/ffmpeg": "^0.12.15",
@@ -15,16 +35,5 @@
     "qrcode-terminal": "^0.12.0",
     "sharp": "^0.35.3",
     "webp-converter": "^3.0.1"
-  },
-  "description": "Deploy-ready public loader for ALICIAH: downloads the bot, sets it up, and starts it.",
-  "engines": {
-    "node": ">=20"
-  },
-  "license": "MIT",
-  "main": "index.js",
-  "name": "aliciah",
-  "scripts": {
-    "start": "node index.js"
-  },
-  "version": "1.0.0"
+  }
 }
