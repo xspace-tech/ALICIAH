@@ -1,0 +1,9 @@
+# Heroku deploy: Docker worker only (Keith's model).
+# The worker is the only process type, so the app can never come up as a
+# web dyno. The loader binds the platform port itself (status page), so
+# the dyno survives either way.
+build:
+  docker:
+    worker: Dockerfile
+run:
+  worker: node index.js
