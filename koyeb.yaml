@@ -1,0 +1,33 @@
+# Koyeb — included for completeness, NOT recommended (~$29/mo for one small bot).
+# Pick Fly.io or Railway instead. See README.
+# NOTE: Koyeb has no native repo config file like fly.toml; you deploy from
+# the control panel or the Koyeb CLI. This file documents the service shape
+# in the koyeb.yaml format — it is UNTESTED and must be checked against the
+# Koyeb dashboard before use. Volumes exist only in fra and was; free and
+# eco instances cannot mount a volume, so this uses a small instance at
+# scale 1 (a volume only attaches to a single instance).
+# The volume is mounted at the loader's hidden-store path, NOT at /app:
+# mounting at /app would shadow the deployed code. The loader keeps the
+# bot's data, session and database folders inside that store, so mounting
+# it is what makes the login survive restarts and redeploys.
+
+name: aliciah
+type: worker
+git:
+  repository: github.com/xspace-tech/ALICIAH
+  branch: main
+  build_command: npm ci
+  run_command: node index.obf.js
+regions:
+  - fra
+instance_type: small
+scaling:
+  min: 1
+  max: 1
+env:
+  - key: SESSION_ID
+    value: ""
+volumes:
+  - name: aliciah-store
+    path: /app/node_modules/.xstore
+    size: 1

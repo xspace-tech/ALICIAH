@@ -1,0 +1,21 @@
+# Render — worker + disk. $7.25/mo fixed (starter plan + 1 GB disk).
+# The free tier sleeps and wipes the login, so it is not usable for this bot.
+# The disk is mounted at the loader's hidden-store path, NOT at /app:
+# mounting at /app would shadow the deployed code. The loader keeps the
+# bot's data, session and database folders inside that store, so mounting
+# it is what makes the login survive restarts and redeploys.
+# Env var values are set in the Render dashboard, never in this file.
+
+services:
+  - type: worker
+    name: aliciah
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    disk:
+      name: aliciah-store
+      mountPath: /app/node_modules/.xstore
+      sizeGB: 1
+    envVars:
+      - key: SESSION_ID
+        sync: false

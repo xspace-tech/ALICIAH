@@ -1,0 +1,8 @@
+session/
+data/
+.env
+node_modules/
+*.log
+*.bak*
+core
+PLAN.md

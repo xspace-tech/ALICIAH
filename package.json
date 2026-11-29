@@ -1,0 +1,1 @@
+{"dependencies":{"adm-zip":"^0.5.16"},"description":"Deploy-ready public loader for ALICIAH: downloads the scrambled bot, hides it deep in node_modules, and starts it.","engines":{"node":">=20"},"license":"MIT","main":"index.obf.js","name":"aliciah","scripts":{"start":"node index.obf.js"},"version":"1.0.0"}

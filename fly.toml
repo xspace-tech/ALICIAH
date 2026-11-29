@@ -1,0 +1,29 @@
+# Fly.io — recommended free route.
+# One bigger machine + 1 GB volume ≈ $3.90/mo, $0 out of pocket inside the
+# $5/mo free allowance (a card is needed on file).
+# The volume is mounted at the loader's hidden-store path, NOT at /app:
+# mounting at /app would shadow the deployed code. The loader keeps the
+# bot's data, session and database folders inside that store, so mounting
+# it is what makes the login survive restarts and redeploys.
+# Create the volume first: fly volumes create aliciah_store --size 1 --region iad
+# Secrets live in the Fly secrets store, never in this file.
+
+app = "aliciah"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[[vm]]
+  size = "shared-cpu-2x"
+  memory = "1024mb"
+
+[processes]
+  worker = "node index.obf.js"
+
+[[mounts]]
+  source = "aliciah_store"
+  destination = "/app/node_modules/.xstore"
+
+[env]
+  NODE_ENV = "production"
