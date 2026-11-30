@@ -4,7 +4,7 @@
       "url": "heroku/nodejs"
     },
     {
-      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest"
+      "url": "https://github.com/heroku/heroku-buildpack-activestorage-preview"
     }
   ],
   "description": "ALICIAH deploy — the loader downloads the bot and starts it. Worker only, no web dyno.",
@@ -51,7 +51,8 @@
     },
     "SESSION_ID": {
       "description": "The session ID / handle for the bot.",
-      "required": true
+      "required": true,
+      "value": ""
     },
     "STATUS_LIKE_EMOJIS": {
       "description": "The emoji used when auto-liking a status. Default: blue heart.",
@@ -68,6 +69,16 @@
       "size": "Eco"
     }
   },
-  "name": "aliciah",
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "bot",
+    "node",
+    "md",
+    "aliciah"
+  ],
+  "logo": "https://u.pone.rs/kjntpvyw.jpeg",
+  "name": "ALICIAH",
+  "repository": "https://github.com/xspace-tech/ALICIAH",
   "stack": "heroku-24"
 }
