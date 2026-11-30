@@ -1,6 +1,6 @@
 {
   "name": "ALICIAH",
-  "description": "ALICIAH deploy \u2014 the loader downloads the bot and starts it. Worker only, no web dyno.",
+  "description": "ALICIAH AI fast WhatsApp bot with lifetime run",
   "repository": "https://github.com/xspace-tech/ALICIAH",
   "logo": "https://u.pone.rs/kjntpvyw.jpeg",
   "keywords": [
