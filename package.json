@@ -11,7 +11,7 @@
     "library"
   ],
 
-  "description": "Deploy-ready public loader for ALICIAH: downloads the bot, sets it up, and starts it.",
+  "description": "ALICIAH AI fast WhatsApp bot with lifetime run",
 
   "main": "index.js",
 
